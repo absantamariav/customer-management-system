@@ -4,10 +4,6 @@ A CRM application built with **Vanilla JavaScript**, **JSON Server**, and **Tail
 
 The application uses JSON Server to simulate a REST API and handle data persistence, allowing the frontend to communicate with a backend through HTTP requests using the Fetch API.
 
-## Live Demo
-
-[View the project](https://absantamariav.github.io/customer-management-system/)
-
 ## Features
 
 * **Customer Listing**: Retrieve and display registered customers, including their name, email, phone number, and company.
