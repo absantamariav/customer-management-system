@@ -10,12 +10,12 @@ The application uses JSON Server to simulate a REST API and handle data persiste
 
 ## Features
 
-**Customer Listing**: Retrieve and display registered customers, including their name, email, phone number, and company.
-**Add Customers**: Register new customers through a form with required-field validation.
-**Edit Customer Information**: Retrieve existing customer data and update individual records.
-**Delete Customers**: Remove customer records with a confirmation prompt.
-**Responsive Design**: Adapt the customer table into a card-like layout on smaller screens.
-**Dynamic Notifications**: Display success and error messages based on user interactions.
+* **Customer Listing**: Retrieve and display registered customers, including their name, email, phone number, and company.
+* **Add Customers**: Register new customers through a form with required-field validation.
+* **Edit Customer Information**: Retrieve existing customer data and update individual records.
+* **Delete Customers**: Remove customer records with a confirmation prompt.
+* **Responsive Design**: Adapt the customer table into a card-like layout on smaller screens.
+* **Dynamic Notifications**: Display success and error messages based on user interactions.
 
 ## Technologies
 
@@ -42,15 +42,15 @@ The application uses JSON Server to simulate a REST API and handle data persiste
 
 ## Concepts Practiced
 
-**Fetch API**: Communicate with a simulated REST API through HTTP requests.
-**CRUD Operations**: Implement Create, Read, Update, and Delete functionality using POST, GET, PATCH, and DELETE methods.
-**Async/Await**: Handle asynchronous operations when retrieving and managing customer records.
-**Error Handling**: Use try...catch to handle potential errors during asynchronous operations.
-**ES6 Modules**: Organize application logic into separate modules.
-**Object-Oriented Programming**: Use classes to separate customer management operations from DOM manipulation.
-**DOM Manipulation**: Dynamically render customer records and update the interface.
-**Event Delegation**: Handle dynamically generated elements through event listeners on parent elements.
-**URLSearchParams**: Retrieve customer IDs from URL query parameters when editing records.
+* **Fetch API**: Communicate with a simulated REST API through HTTP requests.
+* **CRUD Operations**: Implement Create, Read, Update, and Delete functionality using POST, GET, PATCH, and DELETE methods.
+* **Async/Await**: Handle asynchronous operations when retrieving and managing customer records.
+* **Error Handling**: Use try...catch to handle potential errors during asynchronous operations.
+* **ES6 Modules**: Organize application logic into separate modules.
+* **Object-Oriented Programming**: Use classes to separate customer management operations from DOM manipulation.
+* **DOM Manipulation**: Dynamically render customer records and update the interface.
+* **Event Delegation**: Handle dynamically generated elements through event listeners on parent elements.
+* **URLSearchParams**: Retrieve customer IDs from URL query parameters when editing records.
 
 ## Run Locally
 
