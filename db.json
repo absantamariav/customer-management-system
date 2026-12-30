@@ -1,11 +1,26 @@
 {
   "clientes": [
     {
-      "nombre": "Juan NUEVO!",
-      "email": "correo2@correo.com",
-      "telefono": "12",
-      "empresa": "12212",
-      "id": 26
+      "nombre": "PRUEBA1",
+      "email": "prueba1@gmail.com",
+      "telefono": "958579059",
+      "empresa": "EMPRESA1",
+      "id": "u6cOL1Uit-8"
+    },
+    {
+      "nombre": "PRUEBA2",
+      "email": "prueba2@correo.com",
+      "telefono": "902185154",
+      "empresa": "EMPRESA2",
+      "id": "ARW3RfiIhPQ"
+    },
+    {
+      "nombre": "PRUEBA3",
+      "email": "prueba3@bezill.com",
+      "telefono": "902185154",
+      "empresa": "EMPRESA3",
+      "id": "3_seMuw2kQ8"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
